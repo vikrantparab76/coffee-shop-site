@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Elm & Ember Coffee</title>
+    <meta
+      name="description"
+      content="Elm & Ember Coffee is a neighborhood coffee shop serving seasonal espresso drinks, house bakes, and slow mornings."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Elm & Ember Coffee home">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span>Elm & Ember</span>
+      </a>
+      <nav class="nav-links" aria-label="Main menu">
+        <a href="#menu">Menu</a>
+        <a href="#story">Story</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="header-button" href="#visit">Order Ahead</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Elm & Ember Coffee">
+        <img
+          class="hero-image"
+          src="assets/coffee-shop-hero.png"
+          alt="Warm modern coffee shop interior with an espresso bar, pastries, plants, and morning light"
+        >
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Roasted daily on Maple Street</p>
+          <h1>Elm & Ember Coffee</h1>
+          <p class="hero-copy">
+            Bright espresso, butter-rich bakes, and a room that gives your morning a softer landing.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#menu">See the Menu</a>
+            <a class="button button-ghost" href="#visit">Plan a Visit</a>
+          </div>
+        </div>
+        <aside class="today-card" aria-label="Today's cafe note">
+          <span>Today</span>
+          <strong>Cardamom latte + pear galette</strong>
+          <small>Open 7:00 AM - 6:00 PM</small>
+        </aside>
+      </section>
+
+      <section class="quick-info" aria-label="Highlights">
+        <div>
+          <strong>Single-origin espresso</strong>
+          <span>Rotating small-lot beans dialed in each morning.</span>
+        </div>
+        <div>
+          <strong>Kitchen bakes</strong>
+          <span>Croissants, hand pies, and savory toast from 7 AM.</span>
+        </div>
+        <div>
+          <strong>Workday friendly</strong>
+          <span>Fast Wi-Fi, quiet corners, and plenty of outlets.</span>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">House favorites</p>
+          <h2>Made for slow sips and quick stops.</h2>
+        </div>
+        <div class="menu-layout">
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab-button active" type="button" role="tab" aria-selected="true" data-menu="coffee">
+              Coffee
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-menu="bakery">
+              Bakery
+            </button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-menu="lunch">
+              Lunch
+            </button>
+          </div>
+          <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section story-section" id="story">
+        <div class="story-copy">
+          <p class="eyebrow">Our rhythm</p>
+          <h2>A neighborhood cafe with a roaster's point of view.</h2>
+          <p>
+            We source lively coffees from trusted import partners, roast in small batches, and keep the
+            menu seasonal without making it precious. The counter moves fast, the tables are comfortable,
+            and the playlist stays just below conversation.
+          </p>
+        </div>
+        <div class="story-stats" aria-label="Cafe details">
+          <div>
+            <span>12</span>
+            <strong>monthly guest roasts</strong>
+          </div>
+          <div>
+            <span>48h</span>
+            <strong>cold brew steep</strong>
+          </div>
+          <div>
+            <span>0</span>
+            <strong>single-use dine-in cups</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section visit-section" id="visit">
+        <div>
+          <p class="eyebrow">Come through</p>
+          <h2>118 Maple Street, open every day.</h2>
+          <div class="visit-details">
+            <p><strong>Hours</strong><span>Mon-Fri 7 AM - 6 PM<br>Sat-Sun 8 AM - 5 PM</span></p>
+            <p><strong>Phone</strong><span>(555) 014-8820</span></p>
+            <p><strong>Email</strong><span>hello@elmandember.example</span></p>
+          </div>
+        </div>
+        <form class="order-card" id="orderForm">
+          <label for="drink">Favorite drink</label>
+          <select id="drink" name="drink">
+            <option>Maple cortado</option>
+            <option>Cardamom latte</option>
+            <option>Honey oat cold brew</option>
+            <option>Espresso tonic</option>
+          </select>
+          <label for="pickup">Pickup window</label>
+          <select id="pickup" name="pickup">
+            <option>In 15 minutes</option>
+            <option>In 30 minutes</option>
+            <option>In 45 minutes</option>
+            <option>Tomorrow morning</option>
+          </select>
+          <button class="button button-primary" type="submit">Set Pickup</button>
+          <p class="form-note" id="formNote">Choose a drink and pickup window.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Elm & Ember Coffee</span>
+      <span>Neighborhood coffee, careful roasting, open doors.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
